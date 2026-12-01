@@ -44,7 +44,7 @@ jobs:
         go-version-file: go.mod
 
     - name: Install Cosign
-      uses: sigstore/cosign-installer@v4.1.2
+      uses: sigstore/cosign-installer@v4.1.4
       with:
         cosign-release: v2.6.3
 
